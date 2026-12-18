@@ -4,7 +4,7 @@ Visualize ROV sensor measurements from a mission log. Load a CSV, let the cleane
 
 It works offline on CSV files. Real-time telemetry (for example from ROS) is left for a later version.
 
-**Live demo:** _coming soon :)_
+**Live demo:** _update soon :)_
 
 ## Screenshots
 
